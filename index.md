@@ -262,15 +262,15 @@ ever since. The problem it addresses, the recipe grammar, the merge and
 harmonization logic, and the design decisions grew out of five years of
 reading LISS codebooks, breaking merges, and rebuilding them.
 
-Later versions were developed with assistance from large language models (LLMs). I used them as
-assistants, not as authors: to review code, stress-test the merge
-engine, cross-reference recipe rules against codebooks and real data
-files, propose refactorings, draft tests and documentation, and speed up
-the grueling parts of package development. Nothing was accepted on
-trust. Every suggestion was read, questioned, run, and frequently
-rejected or rewritten. Whatever ships has passed the full test suite and
-R CMD check, and responsibility for every line, including the mistakes,
-is mine alone.
+Later versions were developed with assistance from large language models
+(LLMs). I used them as assistants, not as authors: to review code,
+stress-test the merge engine, cross-reference recipe rules against
+codebooks and real data files, propose refactorings, draft tests and
+documentation, and speed up the grueling parts of package development.
+Nothing was accepted on trust. Every suggestion was read, questioned,
+run, and frequently rejected or rewritten. Whatever ships has passed the
+full test suite and R CMD check, and responsibility for every line,
+including the mistakes, is mine alone.
 
 `lissr` exists to make merge and harmonization decisions in panel data
 explicit instead of silent. It seems only consistent to be equally
